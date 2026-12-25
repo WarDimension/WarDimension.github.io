@@ -28,6 +28,7 @@
   display: inline-block;
   width: 50%;
   z-index: 1;
+  pointer-events: none;
 }
 .song-img{
   position: relative;
@@ -37,6 +38,7 @@
   margin: 0;
   display: inline-block;
   box-shadow: 5px 0px 6px -3px #000;
+  pointer-events: auto;
 }
 .song-title-disk{
   width: 49.45%;
@@ -252,6 +254,7 @@
   float: right;
 }
 #time-slider{
+  appearance: none;
   -webkit-appearance: none;
   display: block;
   height: 15px;
