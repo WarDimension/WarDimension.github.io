@@ -279,6 +279,8 @@ function openInNew(){
   if((!url()["album"] || currentTrack.albumIndex != selectedAlbum.index || currentTrack.type != selectedAlbum.type) && currentTrack.type != undefined){
     let contentIndex = getContentIndexFromAlbumIndex(currentTrack.type);
 
+    document.body.click();
+
     if(currentTrack.type == "cover" && originalButton.className.includes("active")){
       coverButton.click();
     }
