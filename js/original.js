@@ -1018,7 +1018,7 @@ const songsData = [
       "spotify": "https://open.spotify.com/album/2TICZ2pubfo5zUt4v3DQuR",
       "youtube": "https://www.youtube.com/playlist?list=PLaTsV_jiFOp4",
       //"amazon": "https://www.amazon.com/music/player/albums/",
-      //"bandcamp": "https://wardimension.bandcamp.com/album/winter-snow"
+      "bandcamp": "https://wardimension.bandcamp.com/album/winter-snow"
     },
     {
       //"soundCloud": "https://soundcloud.com/wardimension/sets/winter-snow",
