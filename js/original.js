@@ -993,18 +993,51 @@ const songsData = [
       "bandcamp": "https://wardimension.bandcamp.com/album/glass-castle"
     },
     {
-      //"soundCloud": "https://soundcloud.com/wardimension/sets/evil-within-me",
-      //"joox": "https://www.joox.com/album/u5GThFPDM2HT3lGmo8XBjA==",
+      //"soundCloud": "https://soundcloud.com/wardimension/sets/glass-castle",
+      "joox": "https://www.joox.com/album/SdtciOxHYzY2LCIk9FpDfQ==",
       "flo": "https://www.music-flo.com/detail/album/439348203/albumtrack",
-      //"bugs": "https://music.bugs.co.kr/album/31242648",
+      "bugs": "https://music.bugs.co.kr/album/38184636",
       "netease": "https://music.163.com/#/album?id=275086003",
-      "boomplay": "https://www.boomplay.com/albums/112108823",
+      "boomplay": "https://www.boomplay.com/albums/112108823"
     }],
     "track": [
       {
         "title": "Glass Castle",
         "length": "2:06",
         "youtubeID": "WaoOClg6T4U"
+      }
+    ]
+  },
+  {
+    "title": "Winter Snow",
+    "alt": "winter-snow",
+    "img": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/db9b0a59-1832-436d-be35-c4da781cf1c8/u1nzc2.png/v1/fit/w_800,h_800,q_70,strp/winter_snow_by_wardimension_dnktkga-414w-2x.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODAwIiwicGF0aCI6Ii91L2RiOWIwYTU5LTE4MzItNDM2ZC1iZTM1LWM0ZGE3ODFjZjFjOC91MW56YzIucG5nIiwid2lkdGgiOiI8PTgwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.qwt5_T7YAKuIk5NOk2uULTuGUJJZLnqnJwmXAlW3ElY",
+    "url": [{
+      //"itunes": "https://music.apple.com/album/",
+      "deezer": "https://www.deezer.com/album/993240261",
+      "spotify": "https://open.spotify.com/album/2TICZ2pubfo5zUt4v3DQuR",
+      "youtube": "https://www.youtube.com/playlist?list=PLaTsV_jiFOp4",
+      //"amazon": "https://www.amazon.com/music/player/albums/",
+      //"bandcamp": "https://wardimension.bandcamp.com/album/winter-snow"
+    },
+    {
+      //"soundCloud": "https://soundcloud.com/wardimension/sets/winter-snow",
+      "joox": "https://www.joox.com/album/J7U4fhD3pUB4RxdkLm2fkA==",
+      "flo": "https://www.music-flo.com/detail/album/456472418/albumtrack",
+      "bugs": "https://music.bugs.co.kr/album/40460239",
+      //"netease": "https://music.163.com/#/album?id=275086003",
+      "boomplay": "https://www.boomplay.com/albums/EQVy9ycnq_RoAoLkhRBvsGmW"
+    }],
+    "track": [
+      {
+        "title": "Winter Snow",
+        "length": "1:42",
+        "youtubeID": "odZC30okU9I"
+      },
+      {
+        "title": "Winter Snow -Instrumental-",
+        "length": "1:42",
+        "youtubeID": "i_N6TPachP0"
       }
     ]
   }
